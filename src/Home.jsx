@@ -3,7 +3,7 @@ import DisplayController from "./DisplayController";
 import { useState } from "react";
 export function Home() {
 
-    const [currentDisplay, setCurrentDisplay] = useState("Counter");
+    const [currentDisplay, setCurrentDisplay] = useState("User Card");
     const display=(name)=>{
         setCurrentDisplay(name);
     }

@@ -1,4 +1,5 @@
 import { useState } from "react"
+import "./Counter.css"
 export default function Counter() {
     const [value, setValue] = useState(0)
 
@@ -9,20 +10,19 @@ export default function Counter() {
         setValue(value - 1)
     }
     return (
-        <div className="container-fluid">
-            <div className="row">
-                <h1 className="col-12">Counter</h1>
-                <h4 className="col-12">{value}</h4>
+        <div className="container-fluid justify-content-center" id="counter-block">
+            <div className="row justify-content-center">
+                <h1 className="col-12 text-center">Counter</h1>
+                <h1 className="col-12 text-center">{value}</h1>
             </div>
-            <div className="row">
-                <div className="col-4">
-                    <button className="btn btn-primary" onClick={decrement}>-</button>
+            <div className="row justify-content-around">
+                <div className="col-4 text-end">
+                    <button className="btn " onClick={decrement}>-</button>
                 </div>
-                <div className="col-4">
-                    <button className="btn btn-primary" onClick={increment}>+</button>
+                <div className="col-4 text-start">
+                    <button className="btn " onClick={increment}>+</button>
                 </div>
             </div>
-            <div cla></div>
         </div>
     )
 }
