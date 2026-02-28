@@ -3,7 +3,7 @@ import DisplayController from "./DisplayController";
 import { useState } from "react";
 export function Home() {
 
-    const [currentDisplay, setCurrentDisplay] = useState("User Card");
+    const [currentDisplay, setCurrentDisplay] = useState("Toggle");
     const display=(name)=>{
         setCurrentDisplay(name);
     }
@@ -13,8 +13,9 @@ export function Home() {
     
     <>
         <NavBar display={display} />
+        <div>
         <DisplayController display={currentDisplay} />
-    
+        </div>
     </>
   );
 }

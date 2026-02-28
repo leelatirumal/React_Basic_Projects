@@ -1,6 +1,8 @@
 #user-card-row{
     width: 400px;
-    background-color: #617b95;
+    background-color: #0868c8;
+    padding: 20px;
+    border-radius: 10px;
 }
 .user-photo{
     width: 50%;
